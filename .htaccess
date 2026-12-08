@@ -1,0 +1,26 @@
+# ArenaBook — Apache / Shared Hosting Security Configuration
+Options -Indexes
+
+# Blokir akses langsung ke file sensitif (SQL, config, dotfiles)
+<FilesMatch "\.(sql|env|ini|log|bak|sh)$|^\.">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Blokir akses langsung ke direktori internal aplikasi
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|database|includes)(/|$) - [F,L,NC]
+</IfModule>
+
+# Header keamanan HTTP dasar
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <clipPath id="fav-pitch">
+      <path d="M16.5 11 H54.8 C57.9 11 60 14 59.2 17 L50.8 49 C50.2 51.3 48.1 53 45.7 53 H9.2 C6.1 53 4 50 4.8 47 L13.2 15 C13.8 12.7 15.9 11 16.5 11 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fav-pitch)">
+    <polygon points="0,0 38.4,0 25.6,64 0,64" fill="#2563eb"/>
+    <polygon points="38.4,0 64,0 64,64 25.6,64" fill="#1e3a8a"/>
+    <line x1="36.8" y1="8" x2="27.2" y2="56" stroke="#ffffff" stroke-width="3.8"/>
+    <circle cx="32" cy="32" r="8.6" stroke="#ffffff" stroke-width="3.8"/>
+    <circle cx="32" cy="32" r="2.7" fill="#ffffff"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+# Environment & Kredensial Lokal / Hosting (JANGAN di-commit)
+.env
+.env.*
+config/database.local.php
+
+# File upload dinamis hasil pengujian (5 foto dummy bawaan tetap masuk repo)
+uploads/fields/field_*
+
+# File sistem & editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Folder skill/agent lokal (tidak boleh masuk repo)
+.agents/
+.agent/

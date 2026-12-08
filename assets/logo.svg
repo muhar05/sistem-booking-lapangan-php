@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 46" fill="none">
+  <defs>
+    <mask id="arena-cut">
+      <rect width="64" height="46" fill="#ffffff"/>
+      <line x1="36.2" y1="0" x2="27.8" y2="46" stroke="#000000" stroke-width="3.6"/>
+      <circle cx="32" cy="23" r="8.6" fill="none" stroke="#000000" stroke-width="3.6"/>
+      <circle cx="32" cy="23" r="2.7" fill="#000000"/>
+    </mask>
+    <clipPath id="arena-pitch">
+      <path d="M16.5 3 H54.8 C57.9 3 60 6 59.2 9 L50.8 39 C50.2 41.3 48.1 43 45.7 43 H9.2 C6.1 43 4 40 4.8 37 L13.2 7 C13.8 4.7 15.9 3 16.5 3 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#arena-pitch)" mask="url(#arena-cut)">
+    <polygon points="0,0 36.2,0 27.8,46 0,46" fill="#2563eb"/>
+    <polygon points="36.2,0 64,0 64,46 27.8,46" fill="#0f172a"/>
+  </g>
+</svg>
